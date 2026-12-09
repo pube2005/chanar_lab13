@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/pvrew/chanar_lab13
+plugins: cov-7.1.0, platformdirs-4.14.10, hypothesis-6.170.35
+collected 24 items
+
+tests_pynguin/test_calc.py ...........x............                      [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name      Stmts   Miss  Cover
+-----------------------------
+calc.py      39      2    95%
+-----------------------------
+TOTAL        39      2    95%
+======================== 23 passed, 1 xfailed in 0.31s =========================

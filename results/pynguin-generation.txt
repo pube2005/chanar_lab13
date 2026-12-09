@@ -1,0 +1,6 @@
+[17:20:44] WARNING  [Worker-30387] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-30387] Experienced timeout from test-case execution         execution.py:554
+
+real	2m14.075s
+user	1m35.481s
+sys	0m11.719s
