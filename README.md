@@ -451,3 +451,74 @@ requirements.txt ашиглан сангуудыг суулгасан.
 8. Лекц 9, 11-ийн тестийн хамралт болон алдаа илрүүлэлтийн ойлголттой холбон үзэхэд өндөр coverage нь программын зөв ажиллагааг дангаараа батлахгүй.
 9. Илрүүлсэн программын алдааг strict xfail ашиглан хадгалж, calc.py эх кодыг өөрчлөөгүй.
 10. Pynguin, Hypothesis болон LLM аргуудыг хослуулан ашиглах нь тестийн хамралт, бизнесийн дүрмийн шалгалт болон алдаа илрүүлэх боломжийг сайжруулна.
+
+## 8. Нэмэлт даалгавар — Mutation testing
+
+### 8.1. Зорилго
+
+Автоматаар үүсгэсэн дөрвөн тестийн багцын алдаа илрүүлэх
+чадварыг mutmut ашиглан хэмжиж, line болон branch coverage-ийн
+үр дүнтэй харьцуулсан.
+
+### 8.2. Туршилтын орчин
+
+- Python: 3.12.3
+- Mutmut: 3.10.0
+- Үйлдлийн систем: Ubuntu WSL2
+- Шалгасан модуль: calc.py
+- Зэрэг ажиллах процесс: 2
+- Багц бүрийн мутантын тоо: 107
+
+Mutmut 3.10.0 хувилбарт тохируулан pyproject.toml файлын
+paths_to_mutate тохиргоог source_paths болгон шинэчилсэн.
+
+Тестийн багц бүрийг тусад нь сонгож, өмнөх mutants/
+хавтсыг тусгаарлан шинэ mutation testing ажиллуулсан.
+
+calc.py эх кодыг өөрчлөөгүй.
+
+### 8.3. Mutation score тооцоолол
+
+Mutation score = Killed / Total mutants * 100
+
+Энэ туршилтад бүх мутант killed эсвэл survived төлөвтэй
+байсан тул нийт 107 мутантаар хувааж тооцсон.
+
+### 8.4. Туршилтын үр дүн
+
+| Арга | Тестийн тоо | Mutants | Killed | Survived | Timeout | Mutation score |
+|---|---:|---:|---:|---:|---:|---:|
+| Pynguin | 26 | 107 | 48 | 59 | 0 | 44.86% |
+| Hypothesis | 18 | 107 | 55 | 52 | 0 | 51.40% |
+| ChatGPT | 52 | 107 | 80 | 27 | 0 | 74.77% |
+| Gemini | 81 | 107 | 81 | 26 | 0 | 75.70% |
+
+### 8.5. Coverage болон mutation score-ийн харьцуулалт
+
+| Арга | Line coverage | Branch coverage | Mutation score |
+|---|---:|---:|---:|
+| Pynguin | 94.9% | 93.3% | 44.86% |
+| Hypothesis | 94.9% | 93.3% | 51.40% |
+| ChatGPT | 100% | 100% | 74.77% |
+| Gemini | 100% | 100% | 75.70% |
+
+### 8.6. Нотлох баримтууд
+
+| Арга | Туршилтын гаралт | Мутантын үр дүн |
+|---|---|---|
+| Pynguin | [Run](results/mutation-pynguin-run.txt) | [Results](results/mutation-pynguin-results.txt) |
+| Hypothesis | [Run](results/mutation-hypothesis-run.txt) | [Results](results/mutation-hypothesis-results.txt) |
+| ChatGPT | [Run](results/mutation-ai1-run.txt) | [Results](results/mutation-ai1-results.txt) |
+| Gemini | [Run](results/mutation-ai2-run.txt) | [Results](results/mutation-ai2-results.txt) |
+
+### 8.7. Нэмэлт даалгаврын дүгнэлт
+
+1. Gemini 107 мутантаас 81-ийг илрүүлж 75.70 хувийн mutation score үзүүлсэн.
+2. ChatGPT 80 мутант илрүүлж 74.77 хувийн үр дүн үзүүлсэн.
+3. Hypothesis нь Pynguin-ээс цөөн тесттэй боловч 7 мутантаар илүү илрүүлсэн.
+4. Pynguin болон Hypothesis ижил coverage-тэй боловч mutation score ялгаатай байна.
+5. ChatGPT болон Gemini 100 хувийн coverage-тэй боловч бүх мутантыг илрүүлж чадаагүй.
+6. Иймээс coverage өндөр байх нь тестийн алдаа илрүүлэх чадварыг дангаараа батлахгүй.
+7. Survived мутантуудын дунд эквивалент мутант байж болох бөгөөд тэдгээрийг тусад нь шинжлээгүй.
+8. Gemini энэ туршилтад хамгийн өндөр mutation score үзүүлсэн боловч тестийн тоо ялгаатай тул бүх төсөлд хамгийн сайн арга гэж ерөнхийлөх боломжгүй.
+
