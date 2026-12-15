@@ -1,0 +1,136 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.2, pluggy-1.7.0 -- /home/pvrew/chanar_lab13/venv/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/pvrew/chanar_lab13
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.15.1, hypothesis-6.170.36
+collecting ... collected 81 items
+
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[95-A] PASSED [  1%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[85-B] PASSED [  2%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[75-C] PASSED [  3%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[65-D] PASSED [  4%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[30-F] PASSED [  6%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[0-F] PASSED [  7%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[59.99-F] PASSED [  8%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[60-D] PASSED [  9%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[69.99-D] PASSED [ 11%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[70-C] PASSED [ 12%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[79.99-C] PASSED [ 13%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[80-B] PASSED [ 14%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[89.99-B] PASSED [ 16%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[90-A] PASSED [ 17%]
+tests_ai2/test_ai2.py::test_letter_grade_normal_and_boundary[100-A] PASSED [ 18%]
+tests_ai2/test_ai2.py::test_letter_grade_invalid_raises_value_error[-0.01] PASSED [ 19%]
+tests_ai2/test_ai2.py::test_letter_grade_invalid_raises_value_error[-1] PASSED [ 20%]
+tests_ai2/test_ai2.py::test_letter_grade_invalid_raises_value_error[-100] PASSED [ 22%]
+tests_ai2/test_ai2.py::test_letter_grade_invalid_raises_value_error[100.01] PASSED [ 23%]
+tests_ai2/test_ai2.py::test_letter_grade_invalid_raises_value_error[101] PASSED [ 24%]
+tests_ai2/test_ai2.py::test_letter_grade_invalid_raises_value_error[999] PASSED [ 25%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores0-expected_gpa0] PASSED [ 27%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores1-expected_gpa1] PASSED [ 28%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores2-expected_gpa2] PASSED [ 29%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores3-0.0] PASSED  [ 30%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores4-0.0] PASSED  [ 32%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores5-1.0] PASSED  [ 33%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores6-2.0] PASSED  [ 34%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores7-3.0] PASSED  [ 35%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores8-4.0] PASSED  [ 37%]
+tests_ai2/test_ai2.py::test_gpa_normal_and_boundary[scores9-4.0] PASSED  [ 38%]
+tests_ai2/test_ai2.py::test_gpa_empty_list_raises_value_error PASSED     [ 39%]
+tests_ai2/test_ai2.py::test_gpa_invalid_score_in_list_raises_value_error[bad_scores0] PASSED [ 40%]
+tests_ai2/test_ai2.py::test_gpa_invalid_score_in_list_raises_value_error[bad_scores1] PASSED [ 41%]
+tests_ai2/test_ai2.py::test_gpa_invalid_score_in_list_raises_value_error[bad_scores2] PASSED [ 43%]
+tests_ai2/test_ai2.py::test_gpa_invalid_score_in_list_raises_value_error[bad_scores3] PASSED [ 44%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[4.0-18-False-100] PASSED [ 45%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.8-15-False-100] PASSED [ 46%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.8-14-False-70] PASSED [ 48%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[4.0-12-False-70] PASSED [ 49%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.6-15-False-70] PASSED [ 50%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.4-12-False-70] PASSED [ 51%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.5-11-False-50] PASSED [ 53%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.4-0-False-50] PASSED [ 54%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.2-9-False-50] PASSED [ 55%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.0-0-False-50] PASSED [ 56%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[2.99-20-False-0] PASSED [ 58%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.79-15-False-50] FAILED [ 59%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.39-12-False-50] PASSED [ 60%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[0.0-0-False-0] PASSED [ 61%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[4.0-20-True-0] PASSED [ 62%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.8-15-True-0] PASSED [ 64%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.4-12-True-0] PASSED [ 65%]
+tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.0-10-True-0] PASSED [ 66%]
+tests_ai2/test_ai2.py::test_scholarship_invalid_inputs_raise_value_error[-0.01-15-False] PASSED [ 67%]
+tests_ai2/test_ai2.py::test_scholarship_invalid_inputs_raise_value_error[4.01-15-False] PASSED [ 69%]
+tests_ai2/test_ai2.py::test_scholarship_invalid_inputs_raise_value_error[-1.0-12-True] PASSED [ 70%]
+tests_ai2/test_ai2.py::test_scholarship_invalid_inputs_raise_value_error[5.0-10-False] PASSED [ 71%]
+tests_ai2/test_ai2.py::test_scholarship_invalid_inputs_raise_value_error[3.5--1-False] PASSED [ 72%]
+tests_ai2/test_ai2.py::test_scholarship_invalid_inputs_raise_value_error[4.0--0.01-True] PASSED [ 74%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[8-32-7-8-24-79] PASSED [ 75%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[10-35-9-8-25-87] PASSED [ 76%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[5-25-6-7-20-63] PASSED [ 77%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[0-0-0-0-0-0] PASSED [ 79%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[10-40-10-10-30-100] PASSED [ 80%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[10-0-0-0-0-10] PASSED [ 81%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[0-40-0-0-0-40] PASSED [ 82%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[0-0-10-0-0-10] PASSED [ 83%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[0-0-0-10-0-10] PASSED [ 85%]
+tests_ai2/test_ai2.py::test_total_score_normal_and_boundary[0-0-0-0-30-30] PASSED [ 86%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[-1-20-5-5-15] PASSED [ 87%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[11-20-5-5-15] PASSED [ 88%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5--1-5-5-15] PASSED [ 90%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-41-5-5-15] XFAIL [ 91%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[10-50-10-10-30] XFAIL [ 92%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-20--1-5-15] PASSED [ 93%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-20-11-5-15] PASSED [ 95%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-20-5--1-15] PASSED [ 96%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-20-5-11-15] PASSED [ 97%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-20-5-5--1] PASSED [ 98%]
+tests_ai2/test_ai2.py::test_total_score_invalid_inputs_raise_value_error[5-20-5-5-31] PASSED [100%]
+
+=================================== FAILURES ===================================
+____________ test_scholarship_normal_and_boundary[3.79-15-False-50] ____________
+
+gpa_val = 3.79, credits = 15, has_violation = False, expected = 50
+
+    @pytest.mark.parametrize(
+        "gpa_val, credits, has_violation, expected",
+        [
+            # Tier 100: gpa >= 3.8 and credits >= 15
+            (4.0, 18, False, 100),
+            (3.8, 15, False, 100),
+            # High gpa/credits, but credits < 15 -> falls through to Tier 70 (gpa >= 3.4 and credits >= 12)
+            (3.8, 14, False, 70),
+            (4.0, 12, False, 70),
+            # Tier 70: gpa >= 3.4 and credits >= 12
+            (3.6, 15, False, 70),
+            (3.4, 12, False, 70),
+            # gpa >= 3.4 but credits < 12 -> falls through to Tier 50 (gpa >= 3.0)
+            (3.5, 11, False, 50),
+            (3.4, 0, False, 50),
+            # Tier 50: gpa >= 3.0 (regardless of credits >= 0)
+            (3.2, 9, False, 50),
+            (3.0, 0, False, 50),
+            # Else -> 0
+            (2.99, 20, False, 0),
+            (3.79, 15, False, 50),
+            (3.39, 12, False, 50),
+            (0.0, 0, False, 0),
+            # Violation overrides any high GPA/credits
+            (4.0, 20, True, 0),
+            (3.8, 15, True, 0),
+            (3.4, 12, True, 0),
+            (3.0, 10, True, 0),
+        ],
+    )
+    def test_scholarship_normal_and_boundary(gpa_val, credits, has_violation, expected):
+>       assert calc.scholarship(gpa_val, credits, has_violation) == expected
+E       assert 70 == 50
+E        +  where 70 = <function scholarship at 0x7cb91903f240>(3.79, 15, False)
+E        +    where <function scholarship at 0x7cb91903f240> = calc.scholarship
+
+tests_ai2/test_ai2.py:141: AssertionError
+=========================== short test summary info ============================
+FAILED tests_ai2/test_ai2.py::test_scholarship_normal_and_boundary[3.79-15-False-50]
+=================== 1 failed, 78 passed, 2 xfailed in 0.32s ====================

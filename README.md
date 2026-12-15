@@ -19,12 +19,49 @@ calc.py модулийн автомат тест үүсгэж, хамралт б
 
 ### Python болон pip freeze гаралт
 
-    Python 3.12.3
-    hypothesis==6.170.36
-    mutmut==3.10.0
-    pynguin==0.48.0
-    pytest==8.4.2
-    pytest-cov==7.1.0
+```text
+Python 3.12.3
+black==25.12.0
+bytecode==0.17.0
+click==8.5.1
+coverage==7.18.0
+dill==0.4.1
+docstring_parser==0.18.0
+hypothesis==6.170.36
+iniconfig==2.3.1
+Jinja2==3.1.6
+libcst==1.9.0
+linkify-it-py==2.2.1
+markdown-it-py==4.3.0
+MarkupSafe==3.0.4
+mdit-py-plugins==0.7.0
+mdurl==0.1.2
+multiprocess==0.70.19
+mutmut==3.10.0
+mypy_extensions==1.2.0
+networkx==3.7
+packaging==26.4
+pathspec==1.1.1
+platformdirs==4.15.1
+pluggy==1.7.0
+psutil==7.2.2
+Pygments==2.21.0
+pynguin==0.48.0
+pytest==8.4.2
+pytest-cov==7.1.0
+pytokens==0.4.1
+PyYAML==6.0.5
+rich==14.3.4
+rstr==3.2.2
+setproctitle==1.3.8
+setuptools==80.10.2
+simple-parsing==0.1.9
+sortedcontainers==2.4.0
+textual==8.2.8
+toml==0.10.2
+typeshed_client==2.15.0
+typing_extensions==4.16.0
+```
 
 ## 3. A хэсэг — Pynguin
 
@@ -209,4 +246,145 @@ calc.py эх кодыг өөрчлөөгүй.
 - results/cov-hypothesis.json
 - results/covpct-hypothesis.txt
 - tests_hypothesis/test_properties.py
+
+## 5. C хэсэг — AI ашиглан тест үүсгэх
+
+### C1. AI 1 — ChatGPT (GPT-6.2)
+
+Огноо: 2026-12-15
+
+calc.py эх код болон спецификацид суурилан
+pytest тестүүд үүсгэсэн.
+
+### Before болон After үр дүн
+
+| Хэмжүүр | Before | After |
+|---|---:|---:|
+| Нийт тест | 40 | 52 |
+| Passed | 39 | 50 |
+| Failed | 1 | 0 |
+| Xfailed | 0 | 2 |
+| Line coverage | 100% | 100% |
+| Branch coverage | 100% | 100% |
+| Хамрагдсан мөр | 39/39 | 39/39 |
+| Хамрагдсан салаалал | 30/30 | 30/30 |
+| Хугацаа | 0.42 сек | 0.19 сек |
+
+### Алдааны ангилал
+
+| Тест | Алдаа | Ангилал | Арга хэмжээ |
+|---|---|---|---|
+| test_total_score_invalid[values3] | Мөр 117: DID NOT RAISE ValueError | Code bug | Strict xfail |
+| test_total_score_rejects_over_maximum | Хүчингүй оролт зөвшөөрсөн | Code bug | Strict xfail |
+
+AI hallucination илрээгүй.
+Хоёр xfail нь нэг үндсэн алдааны хоёр илрэл юм.
+
+### Coverage-guided iteration
+
+Анхны line болон branch coverage 100% байсан.
+Хамрагдаагүй мөр болон салаалал байгаагүй.
+
+Иймээс нэмэлт 12 тестээр тэтгэлгийн нөхцөлийн
+хослол, талбар бүрийн зааг утга болон нийт
+онооны дээд хязгаарын шалгалтыг сайжруулсан.
+
+Coverage 100%-д хэвээр үлдсэн боловч тестийн
+бизнес логикийн шалгалт өргөжсөн.
+
+### Туршилтын хязгаарлалт
+
+ChatGPT нь өмнөх Hypothesis туршилтын үр дүнг
+мэдэж байсан тул нуугдсан алдааг хараат бусаар
+шинээр илрүүлсэн гэж үзэх боломжгүй.
+Харин спецификацид суурилсан тестээр баталгаажуулсан.
+
+### Нотлох баримтууд
+
+- prompts/ai1.md
+- tests_ai1/test_ai1.py
+- results/pytest-ai1-before.txt
+- results/pytest-ai1-after.txt
+- results/cov-ai1-before.json
+- results/cov-ai1-after.json
+- results/covpct-ai1-before.txt
+- results/covpct-ai1-after.txt
+
+
+### C2. AI 2 — Google Gemini
+
+Огноо: 2026-12-15
+
+Gemini-д calc.py эх код болон спецификацийг өгсөн.
+Өмнөх автомат тестийн үр дүн болон илрүүлсэн
+алдааны мэдээллийг өгөөгүй.
+
+### Before, Iteration, After үр дүн
+
+| Хэмжүүр | Before | Iteration | After |
+|---|---:|---:|---:|
+| Нийт тест | 75 | 81 | 81 |
+| Passed | 73 | 78 | 79 |
+| Failed | 2 | 1 | 0 |
+| Xfailed | 0 | 2 | 2 |
+| Line coverage | 100% | - | 100% |
+| Branch coverage | 100% | - | 100% |
+| Хамрагдсан мөр | 39/39 | - | 39/39 |
+| Хамрагдсан салаалал | 30/30 | - | 30/30 |
+| Хугацаа | 0.46 сек | 0.32 сек | 0.46 сек |
+
+### Алдааны ангилал
+
+| Тест | Алдааны мэдээлэл | Ангилал | Арга хэмжээ |
+|---|---|---|---|
+| test_total_score_invalid_inputs_raise_value_error[5-41-5-5-15] | Мөр 206: DID NOT RAISE ValueError | Code bug | Strict xfail |
+| test_total_score_invalid_inputs_raise_value_error[10-50-10-10-30] | Мөр 206: DID NOT RAISE ValueError | Code bug | Strict xfail |
+| test_scholarship_normal_and_boundary[3.79-15-False-50] | Мөр 141: AssertionError: assert 70 == 50 | AI hallucination | Expected утгыг 70 болгож зассан |
+
+### AI hallucination шинжилгээ
+
+Gemini нэмэлт тест үүсгэхдээ дараах буруу
+хүлээгдэж буй үр дүнг тодорхойлсон.
+
+    (3.79, 15, False, 50)
+
+Спецификацийн дагуу GPA >= 3.4 бөгөөд
+credits >= 12 бол тэтгэлэг 70 байна.
+
+Иймээс зөв тестийн оролт:
+
+    (3.79, 15, False, 70)
+
+Энэ нь программын алдаа биш, AI-ийн үүсгэсэн
+тестийн алдаа тул xfail ашиглалгүй зассан.
+
+### Coverage-guided iteration
+
+Анхны line болон branch coverage 100% байсан.
+Хамрагдаагүй мөр болон салаалал байгаагүй.
+
+Gemini нэмэлт 6 тест үүсгэж GPA, тэтгэлгийн
+нөхцөлийн хослол болон нийт онооны шалгалтыг
+өргөжүүлсэн.
+
+Нэмэлт тестийн нэг нь буруу expected утгатай
+байсныг спецификацитай тулган зассан.
+
+Хоёр code bug тестийг strict xfail болгон
+хадгалсан. Эдгээр нь нэг үндсэн алдааны
+хоёр өөр илрэл юм.
+
+calc.py эх кодыг өөрчлөөгүй.
+
+### Нотлох баримтууд
+
+- prompts/ai2.md
+- tests_ai2/test_ai2.py
+- results/pytest-ai2-before.txt
+- results/pytest-ai2-iteration.txt
+- results/pytest-ai2-after.txt
+- results/cov-ai2-before.json
+- results/cov-ai2-after.json
+- results/covpct-ai2-before.txt
+- results/covpct-ai2-after.txt
 
