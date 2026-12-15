@@ -1,0 +1,74 @@
+=== MUTATION TESTING RUN ===
+pytest_add_cli_args_test_selection = ["tests_pynguin/"]
+⠋ Generating mutants
+    done in 147ms (1 files mutated, 0 ignored, 0 unmodified)
+⠙ Running stats     ⠹ Running stats
+    done
+⠸ Running clean tests
+    done
+⠼ Running forced fail test
+    done
+Running mutation testing
+⠴ 0/107  🎉 0 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0⠦ 3/107  🎉 3 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0⠧ 9/107  🎉 6 🫥 0  ⏰ 0  🤔 0  🙁 3  🔇 0  🧙 0⠇ 13/107  🎉 7 🫥 0  ⏰ 0  🤔 0  🙁 6  🔇 0  🧙 0⠏ 17/107  🎉 8 🫥 0  ⏰ 0  🤔 0  🙁 9  🔇 0  🧙 0⠋ 23/107  🎉 9 🫥 0  ⏰ 0  🤔 0  🙁 14  🔇 0  🧙 0⠙ 29/107  🎉 13 🫥 0  ⏰ 0  🤔 0  🙁 16  🔇 0  🧙 0⠹ 35/107  🎉 16 🫥 0  ⏰ 0  🤔 0  🙁 19  🔇 0  🧙 0⠸ 40/107  🎉 18 🫥 0  ⏰ 0  🤔 0  🙁 22  🔇 0  🧙 0⠼ 45/107  🎉 19 🫥 0  ⏰ 0  🤔 0  🙁 26  🔇 0  🧙 0⠴ 50/107  🎉 22 🫥 0  ⏰ 0  🤔 0  🙁 28  🔇 0  🧙 0⠦ 54/107  🎉 24 🫥 0  ⏰ 0  🤔 0  🙁 30  🔇 0  🧙 0⠧ 59/107  🎉 26 🫥 0  ⏰ 0  🤔 0  🙁 33  🔇 0  🧙 0⠇ 64/107  🎉 28 🫥 0  ⏰ 0  🤔 0  🙁 36  🔇 0  🧙 0⠏ 68/107  🎉 29 🫥 0  ⏰ 0  🤔 0  🙁 39  🔇 0  🧙 0⠋ 73/107  🎉 30 🫥 0  ⏰ 0  🤔 0  🙁 43  🔇 0  🧙 0⠙ 77/107  🎉 31 🫥 0  ⏰ 0  🤔 0  🙁 46  🔇 0  🧙 0⠹ 83/107  🎉 33 🫥 0  ⏰ 0  🤔 0  🙁 50  🔇 0  🧙 0⠸ 88/107  🎉 36 🫥 0  ⏰ 0  🤔 0  🙁 52  🔇 0  🧙 0⠼ 93/107  🎉 38 🫥 0  ⏰ 0  🤔 0  🙁 55  🔇 0  🧙 0⠴ 99/107  🎉 42 🫥 0  ⏰ 0  🤔 0  🙁 57  🔇 0  🧙 0⠦ 104/107  🎉 45 🫥 0  ⏰ 0  🤔 0  🙁 59  🔇 0  🧙 0⠧ 107/107  🎉 48 🫥 0  ⏰ 0  🤔 0  🙁 59  🔇 0  🧙 0
+43.07 mutations/second
+
+=== MUTATION TESTING RESULTS ===
+    calc.x_letter_grade__mutmut_4: survived
+    calc.x_letter_grade__mutmut_5: survived
+    calc.x_letter_grade__mutmut_6: survived
+    calc.x_letter_grade__mutmut_7: survived
+    calc.x_letter_grade__mutmut_8: survived
+    calc.x_letter_grade__mutmut_11: survived
+    calc.x_letter_grade__mutmut_12: survived
+    calc.x_letter_grade__mutmut_19: survived
+    calc.x_letter_grade__mutmut_20: survived
+    calc.x_gpa__mutmut_2: survived
+    calc.x_gpa__mutmut_3: survived
+    calc.x_gpa__mutmut_4: survived
+    calc.x_gpa__mutmut_5: survived
+    calc.x_gpa__mutmut_6: survived
+    calc.x_scholarship__mutmut_5: survived
+    calc.x_scholarship__mutmut_6: survived
+    calc.x_scholarship__mutmut_9: survived
+    calc.x_scholarship__mutmut_10: survived
+    calc.x_scholarship__mutmut_11: survived
+    calc.x_scholarship__mutmut_12: survived
+    calc.x_scholarship__mutmut_15: survived
+    calc.x_scholarship__mutmut_16: survived
+    calc.x_scholarship__mutmut_17: survived
+    calc.x_scholarship__mutmut_18: survived
+    calc.x_scholarship__mutmut_19: survived
+    calc.x_scholarship__mutmut_21: survived
+    calc.x_scholarship__mutmut_22: survived
+    calc.x_scholarship__mutmut_23: survived
+    calc.x_scholarship__mutmut_24: survived
+    calc.x_scholarship__mutmut_25: survived
+    calc.x_total_score__mutmut_4: survived
+    calc.x_total_score__mutmut_5: survived
+    calc.x_total_score__mutmut_6: survived
+    calc.x_total_score__mutmut_7: survived
+    calc.x_total_score__mutmut_8: survived
+    calc.x_total_score__mutmut_9: survived
+    calc.x_total_score__mutmut_13: survived
+    calc.x_total_score__mutmut_14: survived
+    calc.x_total_score__mutmut_15: survived
+    calc.x_total_score__mutmut_16: survived
+    calc.x_total_score__mutmut_17: survived
+    calc.x_total_score__mutmut_18: survived
+    calc.x_total_score__mutmut_24: survived
+    calc.x_total_score__mutmut_25: survived
+    calc.x_total_score__mutmut_28: survived
+    calc.x_total_score__mutmut_29: survived
+    calc.x_total_score__mutmut_30: survived
+    calc.x_total_score__mutmut_31: survived
+    calc.x_total_score__mutmut_32: survived
+    calc.x_total_score__mutmut_33: survived
+    calc.x_total_score__mutmut_37: survived
+    calc.x_total_score__mutmut_38: survived
+    calc.x_total_score__mutmut_39: survived
+    calc.x_total_score__mutmut_40: survived
+    calc.x_total_score__mutmut_41: survived
+    calc.x_total_score__mutmut_42: survived
+    calc.x_total_score__mutmut_44: survived
+    calc.x_total_score__mutmut_45: survived
+    calc.x_total_score__mutmut_46: survived

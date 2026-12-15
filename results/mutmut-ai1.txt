@@ -1,0 +1,41 @@
+=== MUTATION TESTING RUN ===
+⠋ Generating mutants
+    done in 152ms (1 files mutated, 0 ignored, 0 unmodified)
+⠙ Running stats     ⠹ Running stats
+    done
+⠸ Running clean tests
+    done
+⠼ Running forced fail test
+    done
+Running mutation testing
+⠴ 0/107  🎉 0 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0⠦ 5/107  🎉 1 🫥 0  ⏰ 0  🤔 0  🙁 4  🔇 0  🧙 0⠧ 10/107  🎉 6 🫥 0  ⏰ 0  🤔 0  🙁 4  🔇 0  🧙 0⠇ 15/107  🎉 11 🫥 0  ⏰ 0  🤔 0  🙁 4  🔇 0  🧙 0⠏ 20/107  🎉 12 🫥 0  ⏰ 0  🤔 0  🙁 8  🔇 0  🧙 0⠋ 25/107  🎉 17 🫥 0  ⏰ 0  🤔 0  🙁 8  🔇 0  🧙 0⠙ 31/107  🎉 23 🫥 0  ⏰ 0  🤔 0  🙁 8  🔇 0  🧙 0⠹ 37/107  🎉 29 🫥 0  ⏰ 0  🤔 0  🙁 8  🔇 0  🧙 0⠸ 43/107  🎉 34 🫥 0  ⏰ 0  🤔 0  🙁 9  🔇 0  🧙 0⠼ 49/107  🎉 40 🫥 0  ⏰ 0  🤔 0  🙁 9  🔇 0  🧙 0⠴ 55/107  🎉 46 🫥 0  ⏰ 0  🤔 0  🙁 9  🔇 0  🧙 0⠦ 60/107  🎉 51 🫥 0  ⏰ 0  🤔 0  🙁 9  🔇 0  🧙 0⠧ 66/107  🎉 57 🫥 0  ⏰ 0  🤔 0  🙁 9  🔇 0  🧙 0⠇ 72/107  🎉 59 🫥 0  ⏰ 0  🤔 0  🙁 13  🔇 0  🧙 0⠏ 78/107  🎉 60 🫥 0  ⏰ 0  🤔 0  🙁 18  🔇 0  🧙 0⠋ 84/107  🎉 65 🫥 0  ⏰ 0  🤔 0  🙁 19  🔇 0  🧙 0⠙ 90/107  🎉 71 🫥 0  ⏰ 0  🤔 0  🙁 19  🔇 0  🧙 0⠹ 96/107  🎉 73 🫥 0  ⏰ 0  🤔 0  🙁 23  🔇 0  🧙 0⠸ 101/107  🎉 76 🫥 0  ⏰ 0  🤔 0  🙁 25  🔇 0  🧙 0⠼ 107/107  🎉 80 🫥 0  ⏰ 0  🤔 0  🙁 27  🔇 0  🧙 0
+47.45 mutations/second
+
+=== MUTATION TESTING RESULTS ===
+    calc.x_letter_grade__mutmut_6: survived
+    calc.x_gpa__mutmut_2: survived
+    calc.x_gpa__mutmut_3: survived
+    calc.x_gpa__mutmut_4: survived
+    calc.x_gpa__mutmut_5: survived
+    calc.x_scholarship__mutmut_9: survived
+    calc.x_scholarship__mutmut_10: survived
+    calc.x_scholarship__mutmut_11: survived
+    calc.x_scholarship__mutmut_12: survived
+    calc.x_total_score__mutmut_6: survived
+    calc.x_total_score__mutmut_7: survived
+    calc.x_total_score__mutmut_8: survived
+    calc.x_total_score__mutmut_9: survived
+    calc.x_total_score__mutmut_13: survived
+    calc.x_total_score__mutmut_14: survived
+    calc.x_total_score__mutmut_15: survived
+    calc.x_total_score__mutmut_16: survived
+    calc.x_total_score__mutmut_17: survived
+    calc.x_total_score__mutmut_18: survived
+    calc.x_total_score__mutmut_30: survived
+    calc.x_total_score__mutmut_31: survived
+    calc.x_total_score__mutmut_32: survived
+    calc.x_total_score__mutmut_33: survived
+    calc.x_total_score__mutmut_39: survived
+    calc.x_total_score__mutmut_40: survived
+    calc.x_total_score__mutmut_41: survived
+    calc.x_total_score__mutmut_42: survived
