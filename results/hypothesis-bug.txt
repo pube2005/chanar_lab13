@@ -1,0 +1,89 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.2, pluggy-1.7.0 -- /home/pvrew/chanar_lab13/venv/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/pvrew/chanar_lab13
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.15.1, hypothesis-6.170.36
+collecting ... collected 18 items
+
+tests_hypothesis/test_properties.py::test_letter_grade_valid_set PASSED  [  5%]
+tests_hypothesis/test_properties.py::test_letter_grade_invalid_score PASSED [ 11%]
+tests_hypothesis/test_properties.py::test_gpa_range PASSED               [ 16%]
+tests_hypothesis/test_properties.py::test_gpa_order_independence PASSED  [ 22%]
+tests_hypothesis/test_properties.py::test_letter_grade_monotonic PASSED  [ 27%]
+tests_hypothesis/test_properties.py::test_scholarship_valid_set PASSED   [ 33%]
+tests_hypothesis/test_properties.py::test_scholarship_violation PASSED   [ 38%]
+tests_hypothesis/test_properties.py::test_total_score_range PASSED       [ 44%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-att] PASSED [ 50%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-lab] PASSED [ 55%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-quiz1] PASSED [ 61%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-quiz2] PASSED [ 66%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-exam] PASSED [ 72%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-att] PASSED [ 77%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-lab] FAILED [ 83%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-quiz1] PASSED [ 88%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-quiz2] PASSED [ 94%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-exam] PASSED [100%]
+
+=================================== FAILURES ===================================
+__________________ test_total_score_invalid_field[above-lab] ___________________
+
+field = 'lab', side = 'above'
+
+    @pytest.mark.parametrize("field", list(LIMITS))
+>   @pytest.mark.parametrize("side", ["below", "above"])
+                   ^^^^^^^^^^^^^^
+
+tests_hypothesis/test_properties.py:101: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+field = 'lab', side = 'above', data = data(...)
+
+    @pytest.mark.parametrize("field", list(LIMITS))
+    @pytest.mark.parametrize("side", ["below", "above"])
+    @given(data=st.data())
+    def test_total_score_invalid_field(field, side, data):
+        values = {
+            name: data.draw(
+                st.integers(0, maximum),
+                label=name
+            )
+            for name, maximum in LIMITS.items()
+            if name != field
+        }
+    
+        maximum = LIMITS[field]
+    
+        if side == "below":
+            values[field] = data.draw(
+                st.integers(-5, -1),
+                label=field
+            )
+        else:
+            values[field] = data.draw(
+                st.integers(maximum + 1, 60),
+                label=field
+            )
+    
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+E       Failing test case: test_total_score_invalid_field(
+E           # The test always failed when commented parts were varied together.
+E           field='lab',
+E           side='above',
+E           data=data(...),
+E       )
+E       Draw 1 (att): 0  # or any other generated value
+E       Draw 2 (quiz1): 0  # or any other generated value
+E       Draw 3 (quiz2): 0  # or any other generated value
+E       Draw 4 (exam): 0  # or any other generated value
+E       Draw 5 (lab): 41
+E       Explanation:
+E           These lines were always and only run by failing test cases:
+E               /home/pvrew/chanar_lab13/calc.py:64
+
+tests_hypothesis/test_properties.py:126: Failed
+=========================== short test summary info ============================
+FAILED tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-lab]
+========================= 1 failed, 17 passed in 1.40s =========================
