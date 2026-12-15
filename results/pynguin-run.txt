@@ -1,0 +1,11 @@
+[22:19:56] WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+           WARNING  [Worker-10062] Experienced timeout from test-case execution         execution.py:554
+
+real	1m8.236s
+user	0m46.552s
+sys	0m6.977s
