@@ -2,6 +2,7 @@
 [tool.pytest.ini_options]
 # tests_*/ хавтсаас "import calc" ажиллахын тулд (үгүй бол ModuleNotFoundError: No module named 'calc')
 pythonpath = ["."]
+testpaths = ["tests_pynguin", "tests_hypothesis", "tests_ai1", "tests_ai2"]
 # tests_pynguin/, tests_ai1/, tests_ai2/-д ижил нэртэй test_calc.py байхад "import file mismatch" гарахгүй
 addopts = "--import-mode=importlib"
 
