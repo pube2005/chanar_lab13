@@ -156,3 +156,57 @@ Pynguin энэ алдааг илрүүлээгүй боловч Hypothesis
 
 Нотлох баримт: results/hypothesis-bug.txt
 
+### B2. Explicit example ба strict xfail
+
+B1 хэсэгт илрүүлсэн сөрөг жишээг @example ашиглан
+тогтмол тестийн оролт болгон хадгалсан.
+
+    @example(att=0, lab=41, quiz1=0, quiz2=0, exam=0)
+
+Алдаа илрүүлсэн тестийг тусад нь салгаж,
+@pytest.mark.xfail(strict=True) тэмдэглэгээ нэмсэн.
+
+Алдааны шалтгаан:
+lab=41 утгыг зөвшөөрч байгаа нь 0-40 гэсэн
+спецификацийн шаардлагыг зөрчсөн.
+
+Бусад талбарын доод болон дээд хязгаарын
+шалгалтыг хэвээр хадгалсан.
+
+strict=True тохиргоо нь алдаа засагдаж тест
+амжилттай болсон тохиолдолд XPASS(strict)
+үүсгэж, тестийн ажиллагааг амжилтгүй болгоно.
+
+### B2 туршилтын үр дүн
+
+| Хэмжүүр | Үр дүн |
+|---|---:|
+| Нийт тест | 18 |
+| Passed | 17 |
+| Failed | 0 |
+| Xfailed | 1 |
+| Line coverage | 94.9% |
+| Branch coverage | 93.3% |
+| Хамрагдсан мөр | 37/39 |
+| Хамрагдсан салаалал | 28/30 |
+| Хамрагдаагүй мөр | 41, 47 |
+| Ажилласан хугацаа | 1.45 секунд |
+
+### Pynguin болон Hypothesis-ийн ажиглалт
+
+Хоёр арга ижил line болон branch coverage үзүүлсэн.
+Гэвч Hypothesis спецификацид суурилсан error contract
+ашигласнаар нуугдсан алдааг илрүүлсэн.
+Иймээс өндөр coverage нь программ алдаагүй
+болохыг дангаараа батлахгүй.
+
+calc.py эх кодыг өөрчлөөгүй.
+
+### Нотлох баримтууд
+
+- results/hypothesis-bug.txt
+- results/pytest-hypothesis.txt
+- results/cov-hypothesis.json
+- results/covpct-hypothesis.txt
+- tests_hypothesis/test_properties.py
+
