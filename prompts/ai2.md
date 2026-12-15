@@ -1,7 +1,7 @@
 # AI 2 — Google Gemini
 
 - AI: Google Gemini
-- Model: Pending confirmation
+- Model: Auto (confirmed via Response details; exact model version not disclosed)
 - Date: 2026-12-15
 
 ## Prompt 1 — Initial test generation
